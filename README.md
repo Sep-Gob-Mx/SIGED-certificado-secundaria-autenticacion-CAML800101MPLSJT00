@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-CAML800101MPLSJT00
+CAML800101MPLSJT00
